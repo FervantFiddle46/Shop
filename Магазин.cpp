@@ -183,7 +183,7 @@ void shop(int choice, int qua, int apple, int applePrice, int orange, int orange
 			{
 				system("cls");
 				std::cout << "Категория Фруктовые:";
-				std::cout << "\n\n1 - Яблочный, 100р.\n2 - Апельсиновый, 110р.\n3 - Абрикосовый, 80р.\n4 - Грушевый, 75р.\n\n5 - Покинуть категорию\n\n";
+				std::cout << "	";
 				choice = 0;
 				std::cin >> choice;
 
